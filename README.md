@@ -1,29 +1,48 @@
-# Olá, eu sou o Matheus Breder 👋
+<div align="center">
 
-*Desenvolvedor Backend Java | Spring Boot | APIs REST*
+<img src="profile/header.svg" width="100%" alt="Matheus Breder — Desenvolvedor Backend Java · Spring Boot · APIs REST" />
 
-Desenvolvo APIs e sistemas web com **Java e Spring Boot**, bancos **PostgreSQL** e **MongoDB**, **Docker** e testes com **JUnit** e **Mockito**. Antes da tecnologia, passei 13 anos com processos, vendas e atendimento B2B. Por isso gosto de entender o problema de negócio antes de escrever a primeira linha de código.
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mbreder/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheusbrederpuc@gmail.com)
+<a href="https://www.linkedin.com/in/mbreder/"><img src="profile/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:matheusbrederpuc@gmail.com"><img src="profile/btn-email.svg" height="40" alt="E-mail" /></a>
+<a href="https://github.com/MathSMB?tab=repositories"><img src="profile/btn-repos.svg" height="40" alt="Repositórios" /></a>
 
----
+</div>
 
-### 🧠 Sobre mim
+## <img src="profile/title-sobre.svg" width="880" alt="01 / Sobre" />
 
-- 🎓 Pós graduando em Sistemas Distribuidos & IA Aplicada (PUC Minas)
-- 🎓 Formado em Análise e Desenvolvimento de Sistemas (Newton Paiva)
-- 💼 Desenvolvedor de software PJ desde 2023 (Astra Software House)
-- 🤖 Uso IA no dia a dia de desenvolvimento (harness, agentes, SDD e acompanhando as inovações)
-- 📍 Pedro Leopoldo/BH, aberto a vagas remotas e híbridas na região
+<p align="center"><img src="profile/about.svg" width="880" alt="Ficha técnica" /></p>
 
-### 🛠️ Tecnologias
+## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
 
-- **Backend:** Java · Spring Boot · Spring Security/JWT · JPA/Hibernate · Maven/Gradle · REST · Swagger/OpenAPI · Microsserviços
-- **Mensageria:** Kafka · RabbitMQ
-- **Dados:** PostgreSQL · MongoDB · SQL
-- **DevOps e nuvem:** Docker · Kubernetes · CI/CD · AWS · Azure · Linux · Git
-- **Testes:** JUnit · Mockito
-- **Frontend:** React · TypeScript · JavaScript
+<p align="center">
+  <a href="https://github.com/MathSMB/instant-payments-platform"><img src="profile/project-instant-payments-platform.svg" width="49%" alt="Instant Payments" /></a>
+  <a href="https://github.com/MathSMB/system-design-platform"><img src="profile/project-system-design-platform.svg" width="49%" alt="System Design Lab" /></a>
+  <a href="https://github.com/MathSMB/quality-gate-skill"><img src="profile/project-quality-gate-skill.svg" width="49%" alt="Quality Gate Skill" /></a>
+  <a href="https://github.com/MathSMB/mercado-livre-ia"><img src="profile/project-mercado-livre-ia.svg" width="49%" alt="Mercado Livre IA" /></a>
+  <a href="https://github.com/MathSMB/busca-ape-2"><img src="profile/project-busca-ape-2.svg" width="49%" alt="Busca-Apê" /></a>
+  <a href="https://github.com/MathSMB/cli-utilitario-de-script-em-imagem-minima"><img src="profile/project-cli-utilitario-de-script-em-imagem-minima.svg" width="49%" alt="CLI em Imagem Mínima" /></a>
+</p>
 
-*Um commit de cada vez.* 🟩
+## <img src="profile/title-stack.svg" width="880" alt="03 / Stack" />
+
+<p align="center"><img src="profile/stack.svg" width="880" alt="Stack em camadas" /></p>
+
+## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
+
+<p align="center"><img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" /></p>
+
+## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
+
+<div align="center">
+
+<p><em>Aberto a oportunidades em backend Java.</em></p>
+
+<a href="https://www.linkedin.com/in/mbreder/">LinkedIn</a> · <a href="mailto:matheusbrederpuc@gmail.com">E-mail</a> · <a href="https://github.com/MathSMB?tab=repositories">Repositórios</a>
+
+<br/><br/>
+
+<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
+
+</div>
